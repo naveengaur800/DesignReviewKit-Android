@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dashed annotation rectangle motif, echoing the kit's trigger icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <path
+            android:pathData="M34,38 h8 M46,38 h8 M58,38 h8 M70,38 h4 v4 M74,46 v8 M74,58 v8 M74,66 v4 h-4 M62,70 h-8 M50,70 h-8 M38,70 h-4 v-4 M34,62 v-8 M34,50 v-8 M34,42 v-4"
+            android:strokeColor="#7C8CF8"
+            android:strokeWidth="3"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M52,50 h16 v12 h-16 z"
+            android:fillColor="#F8A94C" />
+    </group>
+</vector>
